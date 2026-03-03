@@ -52,3 +52,10 @@ No build tools or installation required.
 ---
 
 This project showcases front-end engineering fundamentals, interactive UI logic, mathematical rendering techniques, and device-aware event handling — ideal for demonstrating strong JavaScript core skills without frameworks.
+
+
+
+https://github.com/user-attachments/assets/648910d3-c6c1-4a3a-9f3a-e7b779fd445d
+
+
+
